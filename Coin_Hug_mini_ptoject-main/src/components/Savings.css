@@ -1,0 +1,168 @@
+/* ============================
+   Savings Page Styles
+============================ */
+
+.savings-page {
+  padding: 2rem;
+  background-color: var(--background-light);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title-container {
+  margin-bottom: 2rem;
+}
+
+.savings-page h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.savings-page p {
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.goals-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px; /* prevents over-zoom stretch */
+}
+
+/* Card */
+.card {
+  position: relative;
+  width: 250px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease;
+  cursor: pointer;
+  background: #e6f6fa;
+}
+
+.image-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: all 0.5s ease;
+  z-index: 1;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+/* Expanded Card */
+.card.active {
+  width: 400px;
+  height: 450px;
+}
+
+.card.active .image-wrapper {
+  width: 50%;
+  height: 100%;
+}
+
+/* Details Section */
+.card-details {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: #d3f2fa;
+  opacity: 0;
+  transform: translateX(100%);
+  transition: all 0.5s ease;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card.active .card-details {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.card-details h3,
+.card-details p {
+  margin-bottom: 0.5rem;
+}
+
+.goal-name {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.goal-description {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.goal-progress {
+  font-size: 1rem;
+  color: var(--secondary-color);
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.progress-bar-container {
+  background-color: var(--border-color);
+  border-radius: 50px;
+  height: 8px;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.progress-bar {
+  background-color: var(--secondary-color);
+  height: 100%;
+  border-radius: 50px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    height: 100%;
+  }
+
+  .card.active {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+  }
+
+  .card.active .image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  .card-details {
+    width: 100%;
+    position: relative;
+    transform: translateX(0);
+    opacity: 1;
+    margin-top: 1rem;
+  }
+}

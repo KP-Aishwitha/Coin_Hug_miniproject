@@ -1,0 +1,157 @@
+/* Custom styles for the SmartSaver component */
+
+/* Main layout and colors */
+.bg-gray-50 {
+  background-color: #f9fafb;
+}
+
+.text-gray-800 {
+  color: #1f2937;
+}
+
+/* Header */
+.bg-white {
+  background-color: #ffffff;
+}
+
+.shadow-md {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.text-green-700 {
+  color: #047857;
+}
+
+/* Main Content Sections */
+.text-4xl {
+  font-size: 2.25rem;
+}
+
+.font-extrabold {
+  font-weight: 600;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+/* Card styles for features section */
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.shadow {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+/* AI Planner Form styles */
+.ai-plan-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.ai-plan-card {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.ai-plan-card h2 {
+  font-size: 1.75rem;
+  color: #047857;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #16a34a; /* A vibrant green for focus */
+}
+
+.generate-plan-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #10b981; /* A different shade of green for the button */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.generate-plan-button:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+}
+
+/* Graph Legend */
+.legend-container {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+}
+
+.legend-container span {
+  font-weight: 500;
+}
+
+/* Pause/Resume button */
+.button-container button {
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button-container button:hover {
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.bg-green-700 {
+  background-color: #047857;
+}
+
+/* =============================== */
+/* Animated Gradient Progress Bar */
+/* =============================== */
+.progress-gradient {
+  background: linear-gradient(90deg, #22c55e, #3b82f6, #8b5cf6);
+  background-size: 200% 200%;
+  animation: gradientShift 4s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
